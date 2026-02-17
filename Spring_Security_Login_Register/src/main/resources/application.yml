@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: Spring_Security_Login_Register
+
+  security:
+    user:
+      name: Rajesh        # correct property for default username
+      password: Rajesh@777 # correct property for default password
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Securityloginregister
+    username: postgres
+    password: Rajesh@7788
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
